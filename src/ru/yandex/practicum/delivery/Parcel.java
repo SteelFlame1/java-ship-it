@@ -1,3 +1,5 @@
+package ru.yandex.practicum.delivery;
+
 abstract class Parcel {
     protected String description; //описание посылки
     protected double weight; //вес посылки

@@ -1,3 +1,5 @@
+package ru.yandex.practicum.delivery;
+
 public class StandardParcel extends Parcel { //стандартная посылка
     final double price = 2.0;
 

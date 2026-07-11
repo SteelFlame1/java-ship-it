@@ -1,3 +1,5 @@
+package ru.yandex.practicum.delivery;
+
 public class FragileParcel extends Parcel implements Trackable { //хрупкая посылка
     final double price = 4.0;
     public  FragileParcel(String description, double weight, String deliveryAddress, int sendDay) {

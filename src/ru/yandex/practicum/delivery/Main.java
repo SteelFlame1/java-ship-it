@@ -1,3 +1,5 @@
+package ru.yandex.practicum.delivery;
+
 public class Main {
     public static void main(String[] args) {
         Parcel standard = new StandardParcel("Книга", 1.0, "ул. Ленина, 10", 5);

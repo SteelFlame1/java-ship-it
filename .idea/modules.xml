@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/ShipIt.iml" filepath="$PROJECT_DIR$/ShipIt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java-ship-it-main.iml" filepath="$PROJECT_DIR$/java-ship-it-main.iml" />
     </modules>
   </component>
 </project>

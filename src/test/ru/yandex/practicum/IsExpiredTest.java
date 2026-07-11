@@ -1,4 +1,8 @@
+package test.ru.yandex.practicum;
+
 import org.junit.jupiter.api.Test;
+import ru.yandex.practicum.delivery.PerishableParcel;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 class IsExpiredTest {

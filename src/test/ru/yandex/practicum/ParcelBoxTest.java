@@ -1,4 +1,10 @@
+package test.ru.yandex.practicum;
+
 import org.junit.jupiter.api.Test;
+import ru.yandex.practicum.delivery.Parcel;
+import ru.yandex.practicum.delivery.ParcelBox;
+import ru.yandex.practicum.delivery.StandardParcel;
+
 import java.util.List;
 import static org.junit.jupiter.api.Assertions.*;
 

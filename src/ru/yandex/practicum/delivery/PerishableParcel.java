@@ -1,3 +1,5 @@
+package ru.yandex.practicum.delivery;
+
 public class PerishableParcel extends Parcel { //скоропортящаяся посылка
     final double price = 3.0;
     private int timeToLive; //соклько дней посылка может храниться
